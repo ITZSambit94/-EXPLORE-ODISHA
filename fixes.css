@@ -1,0 +1,7 @@
+/* If an external image fails or stalls, show a calm local fallback instead of a broken icon. */
+img.image-fallback {
+  background: linear-gradient(135deg, #9aaea0, #d6c29a);
+  object-fit: contain;
+  color: transparent;
+  font-size: 0;
+}
